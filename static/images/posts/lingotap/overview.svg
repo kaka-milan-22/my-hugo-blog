@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="460" height="870" viewBox="0 0 460 870" role="img" aria-labelledby="title desc">
 <title id="title">LingoTap 点译：划词即翻，支持多个 LLM</title>
-<desc id="desc">操作示意：划选原句，点击 Translate，查看译文、朗读原句，收藏 drain 和例句。支持八种目标语言、多种模型、中英界面和深浅主题。</desc>
+<desc id="desc">操作示意：划选原句，点击 Translate，查看译文、朗读原句，收藏 drain 和例句。翻译 Provider 支持 OpenAI、Claude 和 Custom (OpenAI-compatible)。支持八种目标语言、中英界面和深浅主题。</desc>
 <style>
 text{font:500 20px -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;fill:#182723}
 .title{font-size:39px;font-weight:750}.sub{font-size:24px;font-weight:650}.label{fill:#185744;font-weight:650}.white{fill:#fff}.word{font-size:26px;font-weight:700}
@@ -26,8 +26,8 @@ text{font:500 20px -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaH
 <text x="29" y="534" class="word">drain</text><text x="108" y="534">疏散（工作负载）</text>
 <text x="29" y="567">Drain the node before maintenance.</text>
 <text x="29" y="600">同词例句归在一起，可导入 / 导出 JSON</text>
-<text x="24" y="663" class="label">模型</text><text x="98" y="663">OpenAI GPT / Claude / Gemini</text>
-<text x="98" y="693">OpenAI-compatible 本地模型或网关</text>
+<text x="24" y="663" class="label">模型</text><text x="98" y="663">OpenAI / Claude</text>
+<text x="98" y="693">Custom (OpenAI-compatible)</text>
 <path d="M24 711H436" stroke="#b9c7be"/>
 <text x="24" y="748" class="label">翻译</text><text x="98" y="748">8 种目标语言</text>
 <rect x="293" y="720" width="129" height="41" rx="10" fill="#fff" stroke="#afc0b5"/>
